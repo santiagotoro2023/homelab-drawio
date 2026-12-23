@@ -1,0 +1,598 @@
+{
+ "libraries": [
+  {
+   "title": {
+    "main": "Homelab"
+   },
+   "entries": [
+    {
+     "id": "homelab-bausteine",
+     "title": {
+      "main": "Bausteine"
+     },
+     "desc": {
+      "main": "Bereiche, Pfeile, Beschriftung, Tabellen, Gerätekarten, Racks und fertige Vorlagen"
+     },
+     "libs": [
+      {
+       "title": {
+        "main": "Bereiche"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/07-bereiche.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "Pfeile / Linien"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/06-pfeile-linien.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "Beschriftung"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/05-beschriftung.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "Tabellen"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/04-tabellen.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "Gerätekarten"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/03-geraetekarten.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "Racks / Ports"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/02-racks-ports.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "Vorlagen"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/bausteine/01-vorlagen.xml",
+       "preload": true
+      }
+     ]
+    },
+    {
+     "id": "homelab-aws-stil",
+     "title": {
+      "main": "Icons AWS-Stil"
+     },
+     "desc": {
+      "main": "26 Kategorien, jedes Icon mit und ohne Text"
+     },
+     "libs": [
+      {
+       "title": {
+        "main": "AWS: Netzwerk"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/26-netzwerk.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Security"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/25-security.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Compute"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/24-compute.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Server-Rollen"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/23-server-rollen.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: VM / Container"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/22-vm-container.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Storage"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/21-storage.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Dienste / Identity"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/20-dienste-identity.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Monitoring / DevOps"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/19-monitoring-devops.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Clients / Geräte"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/18-clients-geraete.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Infrastruktur / IoT"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/17-infrastruktur-iot.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Cloud"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/16-cloud.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Symbole"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/15-symbole.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Protokolle"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/14-protokolle.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Hardware"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/13-firmen-hardware.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Cloud"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/12-firmen-cloud.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen OS"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/11-firmen-os.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Virtualisierung"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/10-firmen-virtualisierung.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Security"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/09-firmen-security.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen VPN / Proxy"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/08-firmen-vpn-proxy.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Monitoring"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/07-firmen-monitoring.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Backup"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/06-firmen-backup.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Datenbanken"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/05-firmen-datenbanken.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Dev"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/04-firmen-dev.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen AI"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/03-firmen-ai.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Medien / Games"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/02-firmen-medien-games.xml",
+       "preload": true
+      },
+      {
+       "title": {
+        "main": "AWS: Firmen Apps"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/aws/01-firmen-apps.xml",
+       "preload": true
+      }
+     ]
+    },
+    {
+     "id": "homelab-k8s-stil",
+     "title": {
+      "main": "Icons Kubernetes-Stil"
+     },
+     "desc": {
+      "main": "26 Kategorien, jedes Icon mit und ohne Text"
+     },
+     "libs": [
+      {
+       "title": {
+        "main": "K8s: Netzwerk"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/26-netzwerk.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Security"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/25-security.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Compute"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/24-compute.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Server-Rollen"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/23-server-rollen.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: VM / Container"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/22-vm-container.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Storage"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/21-storage.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Dienste / Identity"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/20-dienste-identity.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Monitoring / DevOps"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/19-monitoring-devops.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Clients / Geräte"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/18-clients-geraete.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Infrastruktur / IoT"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/17-infrastruktur-iot.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Cloud"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/16-cloud.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Symbole"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/15-symbole.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Protokolle"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/14-protokolle.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Hardware"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/13-firmen-hardware.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Cloud"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/12-firmen-cloud.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen OS"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/11-firmen-os.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Virtualisierung"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/10-firmen-virtualisierung.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Security"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/09-firmen-security.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen VPN / Proxy"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/08-firmen-vpn-proxy.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Monitoring"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/07-firmen-monitoring.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Backup"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/06-firmen-backup.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Datenbanken"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/05-firmen-datenbanken.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Dev"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/04-firmen-dev.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen AI"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/03-firmen-ai.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Medien / Games"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/02-firmen-medien-games.xml"
+      },
+      {
+       "title": {
+        "main": "K8s: Firmen Apps"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/k8s/01-firmen-apps.xml"
+      }
+     ]
+    },
+    {
+     "id": "homelab-linien-stil",
+     "title": {
+      "main": "Icons Linien-Stil"
+     },
+     "desc": {
+      "main": "26 Kategorien, jedes Icon mit und ohne Text"
+     },
+     "libs": [
+      {
+       "title": {
+        "main": "Linien: Netzwerk"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/26-netzwerk.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Security"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/25-security.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Compute"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/24-compute.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Server-Rollen"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/23-server-rollen.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: VM / Container"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/22-vm-container.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Storage"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/21-storage.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Dienste / Identity"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/20-dienste-identity.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Monitoring / DevOps"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/19-monitoring-devops.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Clients / Geräte"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/18-clients-geraete.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Infrastruktur / IoT"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/17-infrastruktur-iot.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Cloud"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/16-cloud.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Symbole"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/15-symbole.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Protokolle"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/14-protokolle.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Hardware"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/13-firmen-hardware.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Cloud"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/12-firmen-cloud.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen OS"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/11-firmen-os.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Virtualisierung"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/10-firmen-virtualisierung.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Security"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/09-firmen-security.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen VPN / Proxy"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/08-firmen-vpn-proxy.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Monitoring"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/07-firmen-monitoring.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Backup"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/06-firmen-backup.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Datenbanken"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/05-firmen-datenbanken.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Dev"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/04-firmen-dev.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen AI"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/03-firmen-ai.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Medien / Games"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/02-firmen-medien-games.xml"
+      },
+      {
+       "title": {
+        "main": "Linien: Firmen Apps"
+       },
+       "url": "https://raw.githubusercontent.com/santiagotoro2023/homelab-drawio/main/linien/01-firmen-apps.xml"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
